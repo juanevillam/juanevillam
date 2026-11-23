@@ -2,7 +2,7 @@
 
 **Product engineer.** I build native iOS apps and web products, and I build them the way I play video games: going for the platinum.
 
-Everything I build for myself — tools I use every day, games, experiments, and the moments behind them — lives at [juanevillam.com](https://juanevillam.com), narrated in my own voice in both Spanish and English.
+Everything I build for myself (tools I use every day, games, experiments, and the moments behind them) lives at [juanevillam.com](https://juanevillam.com), narrated in my own voice in Spanish and English, with Chinese subtitles.
 
 ## My products
 
@@ -11,7 +11,7 @@ Everything I build for myself — tools I use every day, games, experiments, and
 A personal MP3 player shaped the way you want your music to sound. Built native for iPhone, live on the [App Store](https://apps.apple.com/app/id6823850995) and [on the web](https://soundshaper.juanevillam.com). Free, ad-free, offline-first, and open source.
 
 - **Make every song yours.** Change playback speed live with Preserve Pitch, dial in a five-band equalizer or presets, add Echo and Next Room filters, or hand the deck to **DJ Juan**.
-- **Keep the part you love.** Save your favorite seconds as clips and loop them anytime — for one song or across your entire library.
+- **Keep the part you love.** Save your favorite seconds as clips and loop them anytime, for one song or across your entire library.
 - **Always with you.** Your library lives on your phone and works offline, with Home Screen widgets, Lock Screen and Dynamic Island controls, and PlayStation-style trophies all the way to the platinum.
 
 <p>
@@ -25,9 +25,9 @@ The story, in my own voice: [juanevillam.com/sound-shaper](https://juanevillam.c
 
 ### Space Explorer
 
-A 3D wireframe space shooter that fits in 50 KB minified, built for [Platanus Hack](https://hack.platan.us/26-ve)'s arcade challenge. It started as an easter egg I planned for Sound Shaper, and became its own standalone arcade game with procedural 3D meshes, a black hole, and a synthesized soundtrack.
+A 3D wireframe space shooter that fits in 50 KB minified, built for [Platanus Hack Arcade](https://hack.platan.us/26/arcade/space-explorer). It started in July 2026 as an easter egg I planned for Sound Shaper, and became its own standalone arcade game with procedural 3D meshes, a black hole, and a synthesized soundtrack.
 
-Play it at [juanevillam.com/events/space-explorer](https://juanevillam.com/events/space-explorer) · [Platanus Arcade](https://hack.platan.us/26/arcade/space-explorer) · [GitHub](https://github.com/juanevillam/space-explorer).
+Play it at [juanevillam.com/events/space-explorer](https://juanevillam.com/events/space-explorer) · [Platanus Hack Arcade](https://hack.platan.us/26/arcade/space-explorer) · [GitHub](https://github.com/juanevillam/space-explorer).
 
 ### Book Highlighter *(work in progress)*
 
@@ -43,7 +43,7 @@ Beyond software, I keep a corner of [juanevillam.com/more-of-me](https://juanevi
 
 ## Stack
 
-`TypeScript` `React Native` `Expo` `SwiftUI` `Next.js` `React` `Astro` `Web Audio API` `ONNX` `Firebase` `Cloudflare Pages & Workers` `C++` `Figma`
+`TypeScript` `React Native` `Expo` `SwiftUI` `Next.js` `React` `Astro` `Web Audio API` `ONNX` `Firebase` `Cloudflare Pages & Workers` `D1` `C++` `Figma`
 
 ## Contact
 
