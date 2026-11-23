@@ -29,9 +29,9 @@ A 3D wireframe space shooter that fits in 50 KB minified, built for [Platanus Ha
 
 Play it at [juanevillam.com/events/space-explorer](https://juanevillam.com/events/space-explorer) · [Platanus Hack Arcade](https://hack.platan.us/26/arcade/space-explorer) · [GitHub](https://github.com/juanevillam/space-explorer).
 
-### Book Highlighter *(work in progress)*
+### Book Highlighter
 
-An offline-first web reader for the book summaries and sticky-note highlights I capture from physical books, using on-device neural OCR and vector PDF export. Live in early personal use at [bookhighlighter.juanevillam.com](https://bookhighlighter.juanevillam.com) · [GitHub](https://github.com/juanevillam/book-highlighter).
+An offline-first web reader for the book summaries and sticky-note highlights I capture from physical books, using on-device neural OCR and selectable vector PDF export. Live at [bookhighlighter.juanevillam.com](https://bookhighlighter.juanevillam.com) · [GitHub](https://github.com/juanevillam/book-highlighter).
 
 ## Tridi
 
