@@ -47,4 +47,4 @@ Beyond software, I keep a corner of [juanevillam.com/more-of-me](https://juanevi
 
 ## Contact
 
-[juanevillam.com](https://juanevillam.com) · [LinkedIn](https://linkedin.com/in/juanevillam) · [Instagram](https://instagram.com/juanevillam)
+[juanevillam.com](https://juanevillam.com) · [X](https://x.com/juanevillamX) · [LinkedIn](https://linkedin.com/in/juanevillam) · [Instagram](https://instagram.com/juanevillam)
