@@ -39,7 +39,7 @@ Physical AI built in 36 hours at [Platanus Hack 26 Caracas](https://juanevillam.
 
 ## More of me
 
-Beyond software, I keep a corner of [juanevillam.com/more-of-me](https://juanevillam.com/more-of-me) for [Cosmos](https://juanevillam.com/more-of-me/cosmos) (James Webb & Hubble), [Songs](https://juanevillam.com/more-of-me/songs) (a live Sound Shaper preview with my personal library), and [Photos](https://juanevillam.com/more-of-me/photos).
+Beyond software, I keep a corner of [juanevillam.com/more-of-me](https://juanevillam.com/more-of-me) for [Cosmos](https://juanevillam.com/more-of-me/cosmos) (James Webb & Hubble), [Songs](https://juanevillam.com/more-of-me/songs) (a live Sound Shaper preview with my personal library), [Photos and Videos](https://juanevillam.com/more-of-me/photos-and-videos) (my photos and travel videos), [What I Watch](https://juanevillam.com/more-of-me/what-i-watch) (the YouTube videos and channels I follow), and [My Tops](https://juanevillam.com/more-of-me/my-tops) (my top movies and video games).
 
 ## Stack
 
